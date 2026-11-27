@@ -1,0 +1,26 @@
+theme: jekyll-theme-cayman
+show_downloads: false
+
+# 只给笔记专栏的 Markdown 套用主题布局；
+# 根目录的 index.html 和 eat/、guiwei/ 等静态页面不受影响，按原样复制。
+defaults:
+  - scope:
+      path: "blockchain"
+      type: pages
+    values:
+      layout: default
+  - scope:
+      path: "ppt"
+      type: pages
+    values:
+      layout: default
+  - scope:
+      path: "travel"
+      type: pages
+    values:
+      layout: default
+  - scope:
+      path: "crazy4"
+      type: pages
+    values:
+      layout: default

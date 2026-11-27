@@ -1,17 +1,137 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
+
 <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/style.css">
-    <title>PixiJS - Template</title>
-  <script type="module" crossorigin src="/assets/index-D38-VHo_.js"></script>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="impqr 的小站：小工具、游戏与笔记的入口导航。" />
+  <title>impqr · 小站导航</title>
+  <link rel="stylesheet" href="./style.css" />
 </head>
 
 <body>
-    <div id="app">
-        <div id="pixi-container"></div>
-    </div>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">impqr.github.io</p>
+      <h1>小站导航</h1>
+      <p class="lede">
+        一些小工具、一个游戏，还有零散的笔记。<br />
+        挑一个入口进去看看。
+      </p>
+      <p class="count"><span>4</span> 个应用 · <span>4</span> 个笔记栏目</p>
+    </header>
+
+    <section class="grid" aria-label="站点入口">
+
+      <a class="card" href="./eat/" style="--accent: #f59e0b; --accent-soft: rgba(245, 158, 11, .14);">
+        <span class="card-top">
+          <span class="badge">小工具</span>
+          <span class="num">01</span>
+        </span>
+        <h2>今天吃啥</h2>
+        <p>选择困难症救星。三层转盘，从店铺、品类一路转到具体菜品，今晚吃啥不再纠结。</p>
+        <span class="go">进入 <span aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="card" href="./guiwei/" style="--accent: #a78bfa; --accent-soft: rgba(167, 139, 250, .14);">
+        <span class="card-top">
+          <span class="badge">互动叙事</span>
+          <span class="num">02</span>
+        </span>
+        <h2>归位</h2>
+        <p>一段关于人格碎片的沉浸式故事。四块自我在意识深处拉扯、对峙，等待重新归位。</p>
+        <span class="go">进入 <span aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="card" href="./jd/" style="--accent: #34d399; --accent-soft: rgba(52, 211, 153, .14);">
+        <span class="card-top">
+          <span class="badge">图集</span>
+          <span class="num">03</span>
+        </span>
+        <h2>柯木塱经典语录</h2>
+        <p>经典语录图片轮播。左右切换，自动播放，适合随手翻两页。</p>
+        <span class="go">进入 <span aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="card" href="./ssq/" style="--accent: #f87171; --accent-soft: rgba(248, 113, 113, .14);">
+        <span class="card-top">
+          <span class="badge">小工具</span>
+          <span class="num">04</span>
+        </span>
+        <h2>双色球随机选号</h2>
+        <p>一键生成随机号码，红球蓝球全交给运气。买彩票前图个乐，理性投注。</p>
+        <span class="go">进入 <span aria-hidden="true">→</span></span>
+      </a>
+
+    </section>
+
+    <section class="notes-section" aria-labelledby="notes-title">
+      <header class="notes-head">
+        <div>
+          <p class="eyebrow eyebrow--sub">笔记 / 二级目录</p>
+          <h2 id="notes-title">笔记栏目</h2>
+        </div>
+        <p class="notes-desc">四个独立专栏，共 7 篇内容。</p>
+      </header>
+
+      <div class="notes-grid">
+
+        <article class="note-card" style="--accent: #38bdf8; --accent-soft: rgba(56, 189, 248, .12);">
+          <a class="note-main" href="./blockchain/">
+            <span class="badge">专题</span>
+            <h3>区块链</h3>
+            <p>科普一些区块链相关的概念和生态。</p>
+          </a>
+          <ul class="note-links">
+            <li><a href="./blockchain/whatis.html">什么是区块链</a></li>
+          </ul>
+        </article>
+
+        <article class="note-card" style="--accent: #a78bfa; --accent-soft: rgba(167, 139, 250, .12);">
+          <a class="note-main" href="./ppt/">
+            <span class="badge">专题</span>
+            <h3>隐私计算</h3>
+            <p>隐私计算技术简介、专业术语与联邦学习。</p>
+          </a>
+          <ul class="note-links">
+            <li><a href="./ppt/intro.html">隐私计算技术简介</a></li>
+            <li><a href="./ppt/term.html">专业术语</a></li>
+            <li><a href="./ppt/fl.html">联邦学习</a></li>
+          </ul>
+        </article>
+
+        <article class="note-card" style="--accent: #34d399; --accent-soft: rgba(52, 211, 153, .12);">
+          <a class="note-main" href="./travel/">
+            <span class="badge">游记</span>
+            <h3>码农游记</h3>
+            <p>作为程序员的一些旅游笔记。</p>
+          </a>
+          <ul class="note-links">
+            <li><a href="./travel/why.html">行万里路</a></li>
+            <li><a href="./travel/wuhan01.html">武汉：痛并快乐着</a></li>
+          </ul>
+        </article>
+
+        <article class="note-card" style="--accent: #f472b6; --accent-soft: rgba(244, 114, 182, .12);">
+          <a class="note-main" href="./crazy4/">
+            <span class="badge">文案</span>
+            <h3>疯狂星期四</h3>
+            <p>肯德基疯狂星期四文案合集，均来源于网络。</p>
+          </a>
+          <ul class="note-links">
+            <li><a href="./crazy4/">全部文案</a></li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>© impqr</span>
+      <a href="mailto:impqr@qq.com">impqr@qq.com</a>
+    </footer>
+  </main>
 </body>
+
 </html>
