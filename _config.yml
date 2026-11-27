@@ -5,11 +5,6 @@ show_downloads: false
 # 根目录的 index.html 和 eat/、guiwei/ 等静态页面不受影响，按原样复制。
 defaults:
   - scope:
-      path: "blockchain"
-      type: pages
-    values:
-      layout: default
-  - scope:
       path: "ppt"
       type: pages
     values:
